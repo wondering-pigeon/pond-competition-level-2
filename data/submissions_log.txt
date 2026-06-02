@@ -1,0 +1,29 @@
+Leaderboard Submissions and Results for Duemelin (Level 2)
+======================================================================
+Submission File                                    | Score    | Timestamp           
+----------------------------------------------------------------------
+v44_anti_a100.csv                                  | 0.0359   | 2026-05-17 08:38:20 
+v44_hex_shift_a100.csv                             | 0.0358   | 2026-05-17 08:23:39 
+SPECTRA_WALL_ORTHO.csv                             | 0.0382   | 2026-05-17 08:23:10 
+temporal_hybrid.csv                                | 0.0294   | 2026-05-16 09:29:56 
+performance_weighted.csv                           | 0.0286   | 2026-05-16 02:19:29 
+median_ensemble.csv                                | 0.0277   | 2026-05-16 02:19:06 
+top_focus_variance.csv                             | 0.0293   | 2026-05-16 00:48:07 
+variance_reduction.csv                             | 0.0323   | 2026-05-16 00:47:57 
+top_repo_focus.csv                                 | 0.0293   | 2026-05-16 00:47:39 
+v28_aggr_a1000.csv                                 | 0.0436   | 2026-05-14 13:45:59 
+STATEVAL_FROM0491_PRIMARY.csv                      | 0.0564   | 2026-05-14 13:42:34 
+sa_discrete_blend_a080.csv                         | 0.0683   | 2026-05-14 13:42:04 
+STATEVAL_FROM0578_GEOM_PRIMARY.csv                 | 0.0509   | 2026-05-13 16:17:15 
+anti_rigor_m200.csv                                | 0.1053   | 2026-05-13 16:16:51 
+anti_rigor_m100.csv                                | 0.0837   | 2026-05-13 16:16:42 
+adam_l1fit_from_v17.csv                            | 0.0729   | 2026-05-05 11:27:26 
+centroid_beta0025.csv                              | 0.0918   | 2026-05-05 10:39:08 
+newprobes.csv                                      | 0.0926   | 2026-05-05 10:18:03 
+anti_feature_m025.csv                              | 0.0918   | 2026-05-04 23:48:54 
+v16_contender_antigrad_from_0710_m100.csv          | 0.0704   | 2026-05-03 11:11:57 
+parabola_valley_floor_alpha_0_519.csv              | 0.0711   | 2026-05-03 11:11:34 
+vshape_valley_floor_alpha_1_050.csv                | 0.0712   | 2026-05-03 11:11:19 
+SAFE_NUDGE_50_PCT_TOWARD_0785.csv                  | 0.0798   | 2026-05-02 22:32:55 
+SAFE_NUDGE_30_PCT_TOWARD_0785.csv                  | 0.0804   | 2026-05-02 22:32:47 
+linefloor_antipivot80_fitm0524_from0780_invmean5_a0050.csv | 0.0743   | 2026-05-02 22:32:34 
